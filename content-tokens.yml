@@ -1,0 +1,36 @@
+version: 1
+description: Reusable language decisions for common product concepts.
+
+actions:
+  save: Save
+  add: Add
+  edit: Edit
+  delete: Delete
+  cancel: Cancel
+  close: Close
+  retry: Try again
+  continue: Continue
+  back: Back
+  search: Search
+  filter: Filter
+  sort: Sort
+
+common_states:
+  draft: Draft
+  in_review: In review
+  approved: Approved
+  published: Published
+  archived: Archived
+
+severity:
+  info: Information
+  success: Success
+  warning: Warning
+  error: Error
+
+rules:
+  - One concept should have one primary term.
+  - Action labels should describe outcomes whenever possible.
+  - Status terms should be defined centrally.
+  - Destructive actions should name the destructive outcome.
+  - Product-wide terms should not be changed inside a single feature without a documented reason.

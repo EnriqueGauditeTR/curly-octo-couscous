@@ -1,0 +1,103 @@
+version: 2
+name: content-design-system
+voice:
+  - friendly
+  - informal
+  - informative
+  - polite
+  - helpful
+
+foundations:
+  - clarity
+  - user-task
+  - content-as-interaction
+  - terminology
+  - voice-and-tone
+  - plain-language
+  - accessibility
+  - localization
+  - hierarchy
+  - quality-check
+
+patterns:
+  - id: page-title
+    status: recommended
+    guidance: components/page-title.md
+  - id: section-heading
+    status: recommended
+    guidance: components/section-heading.md
+  - id: supporting-text
+    status: recommended
+    guidance: components/supporting-text.md
+  - id: label
+    status: required
+    guidance: components/label.md
+  - id: button
+    status: required
+    guidance: components/button.md
+  - id: link
+    status: required
+    guidance: components/link.md
+  - id: helper-text
+    status: recommended
+    guidance: components/helper-text.md
+  - id: tooltip
+    status: recommended
+    guidance: components/tooltip.md
+  - id: form-field
+    status: required
+    guidance: components/form-field.md
+  - id: validation
+    status: recommended
+    guidance: components/validation.md
+  - id: error-message
+    status: required
+    guidance: components/error-message.md
+  - id: warning
+    status: recommended
+    guidance: components/warning.md
+  - id: confirmation
+    status: recommended
+    guidance: components/confirmation.md
+  - id: success-message
+    status: recommended
+    guidance: components/success-message.md
+  - id: empty-state
+    status: recommended
+    guidance: components/empty-state.md
+  - id: loading-state
+    status: recommended
+    guidance: components/loading-state.md
+  - id: notification
+    status: recommended
+    guidance: components/notification.md
+  - id: status
+    status: required
+    guidance: components/status.md
+  - id: progress
+    status: recommended
+    guidance: components/progress.md
+  - id: search-guidance
+    status: recommended
+    guidance: components/search-guidance.md
+  - id: filter-sort-guidance
+    status: recommended
+    guidance: components/filter-sort-guidance.md
+  - id: permission-message
+    status: recommended
+    guidance: components/permission-message.md
+  - id: destructive-action
+    status: required
+    guidance: components/destructive-action.md
+  - id: disclosure
+    status: recommended
+    guidance: components/disclosure.md
+  - id: onboarding
+    status: recommended
+    guidance: components/onboarding.md
+  - id: educational-content
+    status: recommended
+    guidance: components/educational-content.md
+  - id: accessibility-text
+    status: required
+    guidance: components/accessibility-text.md
